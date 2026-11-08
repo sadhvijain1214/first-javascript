@@ -1,0 +1,7 @@
+let gamenum = 23;
+ let usernum = prompt("Enter a number:");
+
+while(usernum != gamenum){
+ usernum = prompt("you guess a wrong number. try again:");
+}
+console.log("you guess a right number");
