@@ -1,0 +1,10 @@
+
+let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+
+let search = "Mango";
+
+if (fruits.includes(search)) {
+    console.log(search + " is available!");
+} else {
+    console.log(search + " is not available!");
+}
