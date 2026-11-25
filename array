@@ -1,0 +1,5 @@
+let students = ["Aman", "Riya", "Rahul", "Priya"];
+
+for (let i = 0; i < students.length; i++) {
+    console.log("Student:", students[i]);
+}
