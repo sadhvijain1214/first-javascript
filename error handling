@@ -1,0 +1,12 @@
+let num = 0;
+
+try {
+    if (num === 0) {
+        throw new Error("Cannot divide by zero!");
+    }
+
+    console.log(100 / num);
+}
+catch (error) {
+    console.log("Error:", error.message);
+}
