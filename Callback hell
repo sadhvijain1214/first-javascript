@@ -1,0 +1,31 @@
+function loginUser(callback) {
+    setTimeout(() => {
+        console.log("User logged in");
+
+        callback();
+    }, 1000);
+}
+
+function getUserDetails(callback) {
+    setTimeout(() => {
+        console.log("User details fetched");
+
+        callback();
+    }, 1000);
+}
+
+function getUserPosts(callback) {
+    setTimeout(() => {
+        console.log("User posts fetched");
+
+        callback();
+    }, 1000);
+}
+
+loginUser(() => {
+    getUserDetails(() => {
+        getUserPosts(() => {
+            console.log("All tasks completed");
+        });
+    });
+});
